@@ -1,8 +1,8 @@
 {
   "scan": {
     "mode": "Live Yahoo Finance",
-    "generated_at": "2026-12-04T16:01:16-06:00",
-    "local_time": "4:01 PM",
+    "generated_at": "2026-12-04T17:39:01-06:00",
+    "local_time": "5:39 PM",
     "timezone": "America/Chicago",
     "market_status": "closed",
     "data_source": "Yahoo Finance via yfinance"
