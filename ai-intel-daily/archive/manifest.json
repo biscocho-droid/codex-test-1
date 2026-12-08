@@ -1,6 +1,13 @@
 {
   "archives": [
     {
+      "date": "2026-12-08",
+      "path": "2026-12-08.json",
+      "generatedAt": "2026-12-08T21:07:45+00:00",
+      "itemCount": 80,
+      "sourceCount": 11
+    },
+    {
       "date": "2026-12-07",
       "path": "2026-12-07.json",
       "generatedAt": "2026-12-07T22:28:23+00:00",
@@ -307,13 +314,6 @@
       "generatedAt": "2026-10-24T13:05:01+00:00",
       "itemCount": 80,
       "sourceCount": 14
-    },
-    {
-      "date": "2026-10-23",
-      "path": "2026-10-23.json",
-      "generatedAt": "2026-10-23T14:02:46+00:00",
-      "itemCount": 80,
-      "sourceCount": 9
     }
   ]
 }
